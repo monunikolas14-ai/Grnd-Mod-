@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+source/**/.vs/
+source/**/x64/Debug/
+source/**/Debug/
+source/**/*.obj
+source/**/*.pdb
+source/**/*.ilk
+source/**/*.tlog
